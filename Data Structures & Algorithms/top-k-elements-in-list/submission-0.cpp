@@ -19,3 +19,6 @@ public:
 
         return final;
 }};
+/*calculate freq sort according to freq desc and push according to freq 
+TC: O(n log n)
+SC: O(n)*/
