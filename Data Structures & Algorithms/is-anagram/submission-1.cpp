@@ -17,3 +17,4 @@ public:
         return true;
     }
 };
+/*can use freq approach for lower space and time complexity O(n) & O(1)*/

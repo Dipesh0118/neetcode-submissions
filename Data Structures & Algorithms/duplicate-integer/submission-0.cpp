@@ -14,3 +14,7 @@ public:
         return false;
     }
 };
+/*
+use hashmap to store frequency and run other loop to check whether exists or not .
+tc & sc O(n)
+*/
