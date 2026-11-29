@@ -15,3 +15,6 @@ public:
         return true;
     }
 };
+/*sc O(nlogn)
+tc O(logn) auxiliary
+*/
